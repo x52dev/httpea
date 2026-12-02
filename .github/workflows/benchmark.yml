@@ -46,7 +46,7 @@ jobs:
         run: cargo codspeed build --all-features --measurement-mode walltime,memory
 
       - name: Run benchmarks
-        uses: CodSpeedHQ/action@v5.6.3
+        uses: CodSpeedHQ/action@v5.8.0
         env:
           DIVAN_SAMPLE_SIZE: "10000"
           DIVAN_SAMPLE_COUNT: "10"
