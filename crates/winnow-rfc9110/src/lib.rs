@@ -3,12 +3,16 @@
 
 #![cfg_attr(docsrs, feature(doc_cfg))]
 
+mod range;
+
 use winnow::{
     error::ErrMode,
     prelude::*,
     stream::{Compare, Stream, StreamIsPartial},
     token::take_while,
 };
+
+pub use self::range::parse_range;
 
 /// Parses `token`.
 ///
